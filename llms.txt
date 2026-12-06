@@ -2,7 +2,7 @@
 
 > GetSorted is a Chicago-based car buying concierge service. We research, negotiate, and review new and used vehicle purchases, leases, and trade-ins on behalf of buyers, so they never have to deal with a dealership alone.
 
-GetSorted serves Chicago and the surrounding suburbs (Evanston, Oak Park, Naperville, Schaumburg, Arlington Heights, and the greater Cook and DuPage County area). Services are flat-fee: a $99 consult, a $199 deal review, and an $899 full negotiation where GetSorted handles the dealer conversation directly.
+GetSorted serves Chicago and the surrounding suburbs (Elmhurst, Oak Park, Evanston, Northbrook, Arlington Heights, Schaumburg, Elgin, Crystal Lake, Naperville, Aurora, Joliet, and the greater Cook, DuPage, Kane, Lake, McHenry and Will County area). Services are flat-fee: a $99 consult, a $199 deal review, and an $899 full negotiation where GetSorted handles the dealer conversation directly. GetSorted is not a broker, takes no money from dealers, and never adds products to a deal. Lease and finance negotiation is available to buyers anywhere in the US.
 
 ## Services
 - [How It Works](https://getsorted.autos/#how): the process for working with GetSorted
